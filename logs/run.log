@@ -6880,3 +6880,29 @@ Mon Apr  6 21:57:00 EDT 2026: Run complete
 2026-11-28 17:20:28,547 INFO Retrying request to /v1/messages in 0.439423 seconds
 2026-11-28 17:20:29,003 INFO Retrying request to /v1/messages in 0.804631 seconds
 2026-11-28 17:20:29,824 ERROR Generation failed for 'george foreman vs ninja foodi grill': Connection error.
+2026-11-29 17:24:32,512 INFO === NicheFlow generation run started (Batch: 5) ===
+2026-11-29 17:24:32,513 INFO Keyword selected: best masticating juicer for celery
+2026-11-29 17:24:32,513 INFO Generating article for: best masticating juicer for celery
+2026-11-29 17:24:32,544 INFO Retrying request to /v1/messages in 0.410619 seconds
+2026-11-29 17:24:32,979 INFO Retrying request to /v1/messages in 0.989196 seconds
+2026-11-29 17:24:33,991 ERROR Generation failed for 'best masticating juicer for celery': Connection error.
+2026-11-29 17:24:33,992 INFO Keyword selected: centrifugal vs masticating juicer
+2026-11-29 17:24:33,992 INFO Generating article for: centrifugal vs masticating juicer
+2026-11-29 17:24:34,016 INFO Retrying request to /v1/messages in 0.382333 seconds
+2026-11-29 17:24:34,420 INFO Retrying request to /v1/messages in 0.941327 seconds
+2026-11-29 17:24:35,383 ERROR Generation failed for 'centrifugal vs masticating juicer': Connection error.
+2026-11-29 17:24:35,384 INFO Keyword selected: best compact juicer for small apartments
+2026-11-29 17:24:35,384 INFO Generating article for: best compact juicer for small apartments
+2026-11-29 17:24:35,405 INFO Retrying request to /v1/messages in 0.480473 seconds
+2026-11-29 17:24:35,908 INFO Retrying request to /v1/messages in 0.802033 seconds
+2026-11-29 17:24:36,732 ERROR Generation failed for 'best compact juicer for small apartments': Connection error.
+2026-11-29 17:24:36,732 INFO Keyword selected: best electric indoor grill for steak
+2026-11-29 17:24:36,732 INFO Generating article for: best electric indoor grill for steak
+2026-11-29 17:24:36,760 INFO Retrying request to /v1/messages in 0.444051 seconds
+2026-11-29 17:24:37,232 INFO Retrying request to /v1/messages in 0.916388 seconds
+2026-11-29 17:24:38,171 ERROR Generation failed for 'best electric indoor grill for steak': Connection error.
+2026-11-29 17:24:38,171 INFO Keyword selected: george foreman vs ninja foodi grill
+2026-11-29 17:24:38,171 INFO Generating article for: george foreman vs ninja foodi grill
+2026-11-29 17:24:38,196 INFO Retrying request to /v1/messages in 0.415680 seconds
+2026-11-29 17:24:38,634 INFO Retrying request to /v1/messages in 0.856603 seconds
+2026-11-29 17:24:39,516 ERROR Generation failed for 'george foreman vs ninja foodi grill': Connection error.
