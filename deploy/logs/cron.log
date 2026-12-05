@@ -7997,3 +7997,9 @@ Generated deploy/index.html with 27 posts.
 [2026-12-05 17:43:22] Step 5: Syncing sitemap.xml ...
 [2026-12-05 17:43:22] Step 5 ✓ sitemap.xml copied
 [2026-12-05 17:43:22] Step 6: Committing and pushing ...
+To https://github.com/nicheflowblog/nicheflowblog.github.io
+   a836d74..6b2eba9  main -> main
+[2026-12-05 17:43:24] Step 6 ✓ Pushed to origin main
+[2026-12-05 17:43:24] ==========================================
+[2026-12-05 17:43:24] Run complete
+[2026-12-05 17:43:24] ==========================================
