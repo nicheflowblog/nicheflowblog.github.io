@@ -7192,3 +7192,29 @@ Mon Apr  6 21:57:00 EDT 2026: Run complete
 2026-12-12 02:06:18,962 INFO Retrying request to /v1/messages in 0.424740 seconds
 2026-12-12 02:06:19,394 INFO Retrying request to /v1/messages in 0.891738 seconds
 2026-12-12 02:06:20,296 ERROR Generation failed for 'george foreman vs ninja foodi grill': Connection to api.anthropic.com failed: LocalProtocolError
+2026-12-13 00:50:41,828 INFO === NicheFlow generation run started (Batch: 5) ===
+2026-12-13 00:50:41,828 INFO Keyword selected: best masticating juicer for celery
+2026-12-13 00:50:41,828 INFO Generating article for: best masticating juicer for celery
+2026-12-13 00:50:41,853 INFO Retrying request to /v1/messages in 0.384453 seconds
+2026-12-13 00:50:42,257 INFO Retrying request to /v1/messages in 0.984470 seconds
+2026-12-13 00:50:43,260 ERROR Generation failed for 'best masticating juicer for celery': Connection to api.anthropic.com failed: LocalProtocolError
+2026-12-13 00:50:43,260 INFO Keyword selected: centrifugal vs masticating juicer
+2026-12-13 00:50:43,260 INFO Generating article for: centrifugal vs masticating juicer
+2026-12-13 00:50:43,276 INFO Retrying request to /v1/messages in 0.442267 seconds
+2026-12-13 00:50:43,735 INFO Retrying request to /v1/messages in 0.998562 seconds
+2026-12-13 00:50:44,752 ERROR Generation failed for 'centrifugal vs masticating juicer': Connection to api.anthropic.com failed: LocalProtocolError
+2026-12-13 00:50:44,752 INFO Keyword selected: best compact juicer for small apartments
+2026-12-13 00:50:44,752 INFO Generating article for: best compact juicer for small apartments
+2026-12-13 00:50:44,769 INFO Retrying request to /v1/messages in 0.384948 seconds
+2026-12-13 00:50:45,172 INFO Retrying request to /v1/messages in 0.971494 seconds
+2026-12-13 00:50:46,166 ERROR Generation failed for 'best compact juicer for small apartments': Connection to api.anthropic.com failed: LocalProtocolError
+2026-12-13 00:50:46,166 INFO Keyword selected: best electric indoor grill for steak
+2026-12-13 00:50:46,166 INFO Generating article for: best electric indoor grill for steak
+2026-12-13 00:50:46,184 INFO Retrying request to /v1/messages in 0.486765 seconds
+2026-12-13 00:50:46,692 INFO Retrying request to /v1/messages in 0.885318 seconds
+2026-12-13 00:50:47,598 ERROR Generation failed for 'best electric indoor grill for steak': Connection to api.anthropic.com failed: LocalProtocolError
+2026-12-13 00:50:47,598 INFO Keyword selected: george foreman vs ninja foodi grill
+2026-12-13 00:50:47,598 INFO Generating article for: george foreman vs ninja foodi grill
+2026-12-13 00:50:47,620 INFO Retrying request to /v1/messages in 0.419816 seconds
+2026-12-13 00:50:48,058 INFO Retrying request to /v1/messages in 0.814093 seconds
+2026-12-13 00:50:48,889 ERROR Generation failed for 'george foreman vs ninja foodi grill': Connection to api.anthropic.com failed: LocalProtocolError
