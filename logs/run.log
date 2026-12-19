@@ -7359,3 +7359,24 @@ Mon Apr  6 21:57:00 EDT 2026: Run complete
 2026-12-18 15:34:30,072 INFO Generating article for: george foreman vs ninja foodi grill
 2026-12-18 15:34:30,148 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
 2026-12-18 15:34:30,149 ERROR Generation failed for 'george foreman vs ninja foodi grill': 401 invalid x-api-key (request_id: req_011Ci9SEiVwN9vYsU1H5Wmrv, path: /v1/messages, type: authentication_error)
+2026-12-19 14:51:20,042 INFO === NicheFlow generation run started (Batch: 5) ===
+2026-12-19 14:51:20,043 INFO Keyword selected: best masticating juicer for celery
+2026-12-19 14:51:20,043 INFO Generating article for: best masticating juicer for celery
+2026-12-19 14:51:20,156 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-12-19 14:51:20,175 ERROR Generation failed for 'best masticating juicer for celery': 401 invalid x-api-key (request_id: req_011CiBGkiHD7CayMHbwtSqWi, path: /v1/messages, type: authentication_error)
+2026-12-19 14:51:20,176 INFO Keyword selected: centrifugal vs masticating juicer
+2026-12-19 14:51:20,176 INFO Generating article for: centrifugal vs masticating juicer
+2026-12-19 14:51:20,253 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-12-19 14:51:20,254 ERROR Generation failed for 'centrifugal vs masticating juicer': 401 invalid x-api-key (request_id: req_011CiBGkihmH5hgcc9Vi4nyj, path: /v1/messages, type: authentication_error)
+2026-12-19 14:51:20,254 INFO Keyword selected: best compact juicer for small apartments
+2026-12-19 14:51:20,254 INFO Generating article for: best compact juicer for small apartments
+2026-12-19 14:51:20,329 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-12-19 14:51:20,330 ERROR Generation failed for 'best compact juicer for small apartments': 401 invalid x-api-key (request_id: req_011CiBGkj2Mj1fajQsKuAeTL, path: /v1/messages, type: authentication_error)
+2026-12-19 14:51:20,330 INFO Keyword selected: best electric indoor grill for steak
+2026-12-19 14:51:20,330 INFO Generating article for: best electric indoor grill for steak
+2026-12-19 14:51:20,406 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-12-19 14:51:20,406 ERROR Generation failed for 'best electric indoor grill for steak': 401 invalid x-api-key (request_id: req_011CiBGkjMiHCpuQBrJy1UD8, path: /v1/messages, type: authentication_error)
+2026-12-19 14:51:20,406 INFO Keyword selected: george foreman vs ninja foodi grill
+2026-12-19 14:51:20,406 INFO Generating article for: george foreman vs ninja foodi grill
+2026-12-19 14:51:20,480 INFO HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-12-19 14:51:20,481 ERROR Generation failed for 'george foreman vs ninja foodi grill': 401 invalid x-api-key (request_id: req_011CiBGkjg4Epcf9nFzENXwG, path: /v1/messages, type: authentication_error)
